@@ -26,4 +26,4 @@ jobs:
       run: git clone http://server.example.com:3000/lab-user/rhel9-soe.git
     
     - name: build and push image
-      run: cd rhel9-soe && podman build -f Containerfile --tag registry.example.com:5000/rhel9/rhel-bootc:latest && podman push registry.example.com:5000/rhel9/rhel-bootc:latest --tls-verify=false
+      run: cd rhel9-soe && podman build -f Containerfile --network=host --tag registry.example.com:5000/rhel9/rhel-bootc:latest && podman push registry.example.com:5000/rhel9/rhel-bootc:latest --tls-verify=false
