@@ -13,8 +13,8 @@ jobs:
 
     steps:
 
-    - name: Add registry.server.com and server.example.com to /etc/hosts
-      run: echo "192.168.122.1 server.example.com registry.example.com" | sudo tee -a /etc/hosts
+#    - name: Add registry.server.com and server.example.com to /etc/hosts
+#      run: echo "192.168.122.1 server.example.com registry.example.com" | sudo tee -a /etc/hosts
 
     - name: Make directory structure
       run: sudo mkdir -p /usr/local/share/ca-certificates/extra
